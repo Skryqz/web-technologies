@@ -43,3 +43,13 @@
 - `Flight` — рейс (номер, ZonedDateTime вылета/прилёта, города), `getFlightDuration()`
 - `TimeZoneConverter` — `convertToZone()` (withZoneSameInstant), `delayFlight()`
 - `Main` — 6 рейсов в разных поясах, таблица в Asia/Almaty, перевод в любой пояс, случайные задержки 15–120 мин, пометка для прилёта в выходной
+
+---
+
+## Лабораторная работа №12 — «Многопоточность» (вариант 2)
+
+Пакет: `kz.ektu.mwt.lab12.adilkhanov.kuanysh`. Только `Thread`, `synchronized`, `wait`/`notifyAll` (без java.util.concurrent).
+
+- `SingleSlot<T>` — «очередь без очереди»: контейнер ёмкостью 1, `put()` ждёт пока место освободится, `take()` ждёт пока объект появится
+- `ConsistentRecord` — «контролируемая запись»: поля a, b, c меняются атомарно (`synchronized update`), читатели получают целостный снимок (`synchronized read`)
+- `Main` — консольное меню, демонстрация обеих задач
