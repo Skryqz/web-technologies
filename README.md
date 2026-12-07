@@ -23,3 +23,13 @@
 - `FilterConfig` — чтение `log_filter.conf` (level, dateFrom, dateTo)
 - `LogFilter` — записи по конфигурации → `log_filtered.txt`
 - `Main` — консольное меню
+
+---
+
+## Лабораторная работа №10 — «Группировка и агрегирование» (вариант 2)
+
+Пакет: `kz.ektu.mwt.lab10.adilkhanov.kuanysh`, данные — `resources/students.txt`.
+
+- `Student` — сущность (имя, группа, курс, город, балл), разбор строки с проверкой
+- `StudentStats` — Stream API: `groupingBy` + `summarizingDouble` (кол-во, сумма, среднее, мин, макс), двойная группировка `Map<Группа, Map<Город, List<Студент>>>`, `averagingDouble`
+- `Main` — консольное меню
