@@ -33,3 +33,13 @@
 - `Student` — сущность (имя, группа, курс, город, балл), разбор строки с проверкой
 - `StudentStats` — Stream API: `groupingBy` + `summarizingDouble` (кол-во, сумма, среднее, мин, макс), двойная группировка `Map<Группа, Map<Город, List<Студент>>>`, `averagingDouble`
 - `Main` — консольное меню
+
+---
+
+## Лабораторная работа №11 — «AirlineTimeConverter» (вариант 2)
+
+Пакет: `kz.ektu.mwt.lab11.adilkhanov.kuanysh`
+
+- `Flight` — рейс (номер, ZonedDateTime вылета/прилёта, города), `getFlightDuration()`
+- `TimeZoneConverter` — `convertToZone()` (withZoneSameInstant), `delayFlight()`
+- `Main` — 6 рейсов в разных поясах, таблица в Asia/Almaty, перевод в любой пояс, случайные задержки 15–120 мин, пометка для прилёта в выходной
